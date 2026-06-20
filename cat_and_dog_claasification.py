@@ -234,5 +234,5 @@ if __name__ == '__main__':
     print(f"测试准确率: {test_acc:.2%}  测试 Loss: {test_loss:.4f}")
 
     # ---- 6. 单张预测 ----
-    image_path = os.path.join(cat_train_dir, 'cat.4001.jpg')
+    image_path = os.path.join(cat_train_dir, 'cat.1.jpg')
     predict(image_path, device, net)

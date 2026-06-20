@@ -8,8 +8,6 @@ __pycache__/
 
 # 训练产物
 temp_data/
-loss_fig/
-model_parameter/
 
 # IDE 配置
 .idea/
